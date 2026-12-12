@@ -10,7 +10,7 @@
     "SessionEnd": [
       {
         "hooks": [
-          { "type": "command", "command": "cd \"$CLAUDE_PROJECT_DIR\" && git add -A && (git diff --cached --quiet || git commit -m \"Auto-sync from $(hostname)\") && git push" }
+          { "type": "command", "command": "cd \"$CLAUDE_PROJECT_DIR\" && git add -A && (git diff --cached --quiet || git commit -m \"Auto-sync from $(hostname)\") && git push", "timeout": 60 }
         ]
       }
     ]
