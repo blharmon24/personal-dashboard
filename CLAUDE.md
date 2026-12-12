@@ -180,3 +180,6 @@ File: `maintenance-tracker.html`. Login-required (same Supabase project: `ebdsxc
 
 **Stats bar:** Vehicles count, Overdue count (all tabs combined), Due Soon count, Home Items count, Warranties Expiring (within 60 days).
 
+
+### Python
+Python 3.14 is installed but not on PATH (the `python` command hits the Microsoft Store alias). Run it with `py` instead, e.g. `py script.py`.
